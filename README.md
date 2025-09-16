@@ -10,10 +10,10 @@
 Je suis un développeur passionné par l'informatique, les jeux vidéo et les sports de nature.  
 Mon intérêt va bien au-delà du développement classique : j'aime explorer les dernières technologies et tendances, en particulier dans le développement web (HTML, CSS, JavaScript) et la programmation orientée objet.
 
-J’aime relever des défis complexes pour créer des solutions efficaces et améliorer l'expérience utilisateur.  
-Ma créativité est aussi nourrie par les jeux vidéo et l’animation 3D.
+J'aime relever des défis complexes pour créer des solutions efficaces et améliorer l'expérience utilisateur.  
+Ma créativité est aussi nourrie par les jeux vidéo et l'animation 3D.
 
-Passionné par les sports de nature, ces activités me permettent de me ressourcer tout en cultivant patience, concentration et esprit d’équipe — des qualités indispensables en développement logiciel comme en plein air.
+Passionné par les sports de nature, ces activités me permettent de me ressourcer tout en cultivant patience, concentration et esprit d'équipe — des qualités indispensables en développement logiciel comme en plein air.
 
 Mon objectif est d'élargir constamment mes compétences tout en intégrant mes passions dans mes projets, et de créer des expériences numériques innovantes et enrichissantes, en maintenant un équilibre entre vie professionnelle et personnelle.
 
@@ -21,207 +21,205 @@ Mon objectif est d'élargir constamment mes compétences tout en intégrant mes 
 
 ## Table des Matières
 
-- [💻 Développement Web](#-développement-web)
-- [🧠 Développement Logiciel](#-développement-logiciel)
-- [🧊 Modélisation & 3D](#-modélisation--3d)
-- [📞 Contact](#-contact)
-- [💖 Support](#-support)
+- [Philosophies](#philosophies)
+- [Sciences](#sciences)
+- [Ingénieries](#ingénieries)
+- [Arts](#arts)
+- [Activités](#activités)
+- [Contact](#contact)
+- [Support](#support)
 
 ---
 
-<img src="./assets/images/web.png" alt="Bannière Web" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
+<a id="philosophies"></a>
+
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-lightbulb"></i> Philosophies</h2>
+</div>
 
 ---
 
-## 💻 Développement Web
+> Ce domaine explore les fondements conceptuels et éthiques qui guident ma réflexion, mes approches méthodologiques et ma vision du développement technologique responsable.
 
-<pre>
-Ce domaine couvre la conception et la réalisation de sites et applications web, en utilisant des technologies comme HTML, CSS,
-JavaScript, PHP, et bases de données.
-</pre>
+### Approches
 
-### Technologies
+![Agile](https://img.shields.io/badge/-Agile-6c5c3f?style=for-the-badge&logo=agile&logoColor=white)
+![Clean Code](https://img.shields.io/badge/-Clean%20Code-262626?style=for-the-badge&logo=code&logoColor=white)
+![DevOps](https://img.shields.io/badge/-DevOps-6c5c3f?style=for-the-badge&logo=devops&logoColor=white)
+![Open Source](https://img.shields.io/badge/-Open%20Source-262626?style=for-the-badge&logo=opensource&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sql&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Prestashop](https://img.shields.io/badge/-Prestashop-FF3366?style=for-the-badge&logo=prestashop&logoColor=white)
+### Principes
 
-### Formations
+Approche centrée sur la qualité du code, les méthodologies agiles, et l'importance de l'éthique dans le développement technologique.
 
-Parcours de formation en HTML, CSS, JavaScript et PHP avec un focus sur l’accessibilité, le responsive design, et les bonnes pratiques de développement web.
+### Réflexions
 
-### Projets
-
-Réalisation de sites web complets, de mini-APIs et d’interfaces dynamiques dans le cadre de formations ou projets personnels.
+Exploration des enjeux contemporains du numérique, de l'accessibilité universelle et de l'impact sociétal des technologies.
 
 ### Organisations
 
-| Logo                                                                                       | Nom de l'organisation | Description                                                                            | Lien                                                |
-| ------------------------------------------------------------------------------------------ | --------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------- |
-| [![HFW](https://github.com/HarmonyFidelis-Web.png)](https://github.com/HarmonyFidelis-Web) | HarmonyFidelis-Web    | Centralise tous mes développements personnels, privés et publics, hors cadre éducatif. | [🔗 Accéder](https://github.com/HarmonyFidelis-Web) |
+| Logo                                                                                                     | Nom de l'organisation     | Description                                               | Lien                                                       |
+| -------------------------------------------------------------------------------------------------------- | ------------------------- | --------------------------------------------------------- | ---------------------------------------------------------- |
+| [![HFP](https://github.com/HarmonyFidelis-Philosophy.png)](https://github.com/HarmonyFidelis-Philosophy) | HarmonyFidelis-Philosophy | Réflexions et écrits sur la philosophie du développement. | [🔗 Accéder](https://github.com/HarmonyFidelis-Philosophy) |
 
 ---
 
-<img src="./assets/images/logiciel.png" alt="Banniere  Développement Logiciel" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
+<a id="sciences"></a>
+
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-microscope"></i> Sciences</h2>
+</div>
 
 ---
 
-## 🧠 Développement Logiciel
+> Ce domaine couvre les connaissances scientifiques et mathématiques qui sous-tendent le développement technologique, incluant l'algorithmique, la logique, et les sciences appliquées.
 
-<pre>
-Ce domaine se concentre sur la création de logiciels, scripts et outils informatiques pour résoudre des problèmes, automatiser des
-tâches, et gérer des données.
-</pre>
+### Disciplines Scientifiques
+
+![Mathematiques](https://img.shields.io/badge/-Mathématiques-6c5c3f?style=for-the-badge&logo=mathematics&logoColor=white)
+![Algorithmique](https://img.shields.io/badge/-Algorithmique-262626?style=for-the-badge&logo=algorithm&logoColor=white)
+![Logique](https://img.shields.io/badge/-Logique-6c5c3f?style=for-the-badge&logo=logic&logoColor=white)
+![Statistiques](https://img.shields.io/badge/-Statistiques-262626?style=for-the-badge&logo=statistics&logoColor=white)
+
+### Fondements
+
+Étude des bases mathématiques et logiques nécessaires à la compréhension des systèmes complexes et des algorithmes.
+
+### Recherche
+
+Exploration des nouvelles approches scientifiques applicables au développement logiciel et à l'innovation technologique.
+
+### Organisations Scientifiques
+
+| Logo                                                                                                 | Nom de l'organisation   | Description                                     | Lien                                                     |
+| ---------------------------------------------------------------------------------------------------- | ----------------------- | ----------------------------------------------- | -------------------------------------------------------- |
+| [![HFS](https://github.com/HarmonyFidelis-Sciences.png)](https://github.com/HarmonyFidelis-Sciences) | HarmonyFidelis-Sciences | Projets et recherches scientifiques appliquées. | [🔗 Accéder](https://github.com/HarmonyFidelis-Sciences) |
+
+---
+
+<a id="ingénieries"></a>
+
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-cogs"></i> Ingénieries</h2>
+</div>
+
+---
+
+> Ce domaine regroupe les aspects techniques et d'ingénierie du développement, incluant l'architecture logicielle, les systèmes, les infrastructures et l'optimisation des performances.
 
 ### Technologies
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![ABL](https://img.shields.io/badge/-ABL-0078D7?style=for-the-badge&logo=progress&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-6c5c3f?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-262626?style=for-the-badge&logo=javascript&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-6c5c3f?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-262626?style=for-the-badge&logo=git&logoColor=white)
 
-### Formations
+### Architecture
 
-Acquisition des bases et avancées en Python, gestion de versions avec Git, scripting Shell pour automatisation, et introduction à ABL pour environnements spécifiques.
+Conception d'architectures logicielles robustes, scalables et maintenables pour des applications complexes.
+
+### Systèmes
+
+Développement et optimisation de systèmes informatiques, gestion des infrastructures et des performances.
+
+### Organisations Techniques
+
+| Logo                                                                                                       | Nom de l'organisation      | Description                                        | Lien                                                        |
+| ---------------------------------------------------------------------------------------------------------- | -------------------------- | -------------------------------------------------- | ----------------------------------------------------------- |
+| [![HFE](https://github.com/HarmonyFidelis-Engineering.png)](https://github.com/HarmonyFidelis-Engineering) | HarmonyFidelis-Engineering | Projets d'ingénierie et d'architecture logicielle. | [🔗 Accéder](https://github.com/HarmonyFidelis-Engineering) |
+
+---
+
+<a id="arts"></a>
+
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-palette"></i> Arts</h2>
+</div>
+
+---
+
+> Ce domaine englobe la créativité et l'expression artistique dans le numérique, incluant le design, la modélisation 3D, l'animation et l'intégration esthétique dans les projets technologiques.
+
+### Disciplines Artistiques
+
+![Design](https://img.shields.io/badge/-Design-6c5c3f?style=for-the-badge&logo=design&logoColor=white)
+![Blender](https://img.shields.io/badge/-Blender-262626?style=for-the-badge&logo=blender&logoColor=white)
+![Photographie](https://img.shields.io/badge/-Photographie-6c5c3f?style=for-the-badge&logo=camera&logoColor=white)
+![Animation](https://img.shields.io/badge/-Animation-262626?style=for-the-badge&logo=animation&logoColor=white)
+
+### Créativité
+
+Exploration de l'intersection entre art et technologie, création de contenus visuels et d'expériences esthétiques.
 
 ### Projets
 
-Développement de scripts et outils dans le cadre de formations ciblées, permettant l’automatisation de processus et la manipulation de données complexes.
+Réalisation de projets artistiques numériques, modélisation 3D et intégration créative dans les développements.
 
-### Organisations
+### Organisations Créatives
 
-| Logo                                                                                                 | Nom de l'organisation   | Description                                               | Lien                                                     |
-| ---------------------------------------------------------------------------------------------------- | ----------------------- | --------------------------------------------------------- | -------------------------------------------------------- |
-| [![HFS](https://github.com/HarmonyFidelis-Software.png)](https://github.com/HarmonyFidelis-Software) | HarmonyFidelis-Software | Projets logiciels personnels automatisation et scripting. | [🔗 Accéder](https://github.com/HarmonyFidelis-Software) |
-
----
-
-<img src="./assets/images/ia.png" alt="Banniere Intelligence Artificielle & Automation" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
+| Logo                                                                                         | Nom de l'organisation | Description                                  | Lien                                                 |
+| -------------------------------------------------------------------------------------------- | --------------------- | -------------------------------------------- | ---------------------------------------------------- |
+| [![HFA](https://github.com/HarmonyFidelis-Arts.png)](https://github.com/HarmonyFidelis-Arts) | HarmonyFidelis-Arts   | Projets artistiques et créations numériques. | [🔗 Accéder](https://github.com/HarmonyFidelis-Arts) |
 
 ---
 
-## 🤖 Intelligence Artificielle & Automation
+<a id="activités"></a>
 
-<pre>
-Ce domaine regroupe les technologies d’IA et d’automatisation permettant de créer des systèmes intelligents pour analyser,
-générer du contenu, ou automatiser des workflows complexes.
-</pre>
-
-### Technologies
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-3B82F6?style=for-the-badge&logo=anthropic&logoColor=white)
-![Make](https://img.shields.io/badge/Make-FF6F61?style=for-the-badge&logo=make&logoColor=white)
-![Seart](https://img.shields.io/badge/Seart-0099FF?style=for-the-badge&logo=artstation&logoColor=white)
-![Midjourney](https://img.shields.io/badge/Midjourney-FF007A?style=for-the-badge&logo=midjourney&logoColor=white)
-
-### Formations
-
-Exploration des fondamentaux de l’IA, apprentissage des frameworks d’API, et maîtrise des plateformes d’automatisation no-code/low-code.
-
-### Projets
-
-Mise en place de bots, workflows automatisés, et génération de contenus dans le cadre de projets pédagogiques et d’apprentissage.
-
-### Organisations
-
-| Logo                                                                                      | Nom de l'organisation | Description                                                             | Lien                                               |
-| ----------------------------------------------------------------------------------------- | --------------------- | ----------------------------------------------------------------------- | -------------------------------------------------- |
-| [![HFAI](https://github.com/HarmonyFidelis-AI.png)](https://github.com/HarmonyFidelis-AI) | HarmonyFidelis-AI     | Projets et expérimentations en intelligence artificielle et automation. | [🔗 Accéder](https://github.com/HarmonyFidelis-AI) |
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-running"></i> Activités</h2>
+</div>
 
 ---
 
-<img src="./assets/images/finance.png" alt="Banniere Finance & Crypto" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
+> Ce domaine regroupe mes activités personnelles et passions qui enrichissent ma perspective et nourrissent ma créativité, contribuant à un équilibre entre développement professionnel et épanouissement personnel.
+
+### Passions
+
+![Sports](https://img.shields.io/badge/-Sports%20de%20nature-6c5c3f?style=for-the-badge&logo=mountain&logoColor=white)
+![Gaming](https://img.shields.io/badge/-Gaming-262626?style=for-the-badge&logo=gamepad&logoColor=white)
+![Musique](https://img.shields.io/badge/-Musique-6c5c3f?style=for-the-badge&logo=music&logoColor=white)
+![Lecture](https://img.shields.io/badge/-Lecture-262626?style=for-the-badge&logo=book&logoColor=white)
+
+### Équilibre
+
+Les sports de nature me permettent de cultiver patience, concentration et esprit d'équipe, qualités essentielles au développement.
+
+### Inspiration
+
+Ces activités nourrissent ma créativité et m'apportent les perspectives nécessaires pour innover dans mes projets technologiques.
+
+### Organisations Personnelles
+
+| Logo                                                                                                       | Nom de l'organisation     | Description                                            | Lien                                                       |
+| ---------------------------------------------------------------------------------------------------------- | ------------------------- | ------------------------------------------------------ | ---------------------------------------------------------- |
+| [![HFAct](https://github.com/HarmonyFidelis-Activities.png)](https://github.com/HarmonyFidelis-Activities) | HarmonyFidelis-Activities | Projets liés à mes activités et passions personnelles. | [🔗 Accéder](https://github.com/HarmonyFidelis-Activities) |
 
 ---
 
-## 💰 Finance & Crypto
+<a id="contact"></a>
 
-<pre>
-Ce domaine inclut la gestion financière, l’investissement, la cryptomonnaie, et les outils analytiques pour optimiser les portefeuilles, suivre les marchés et gérer les risques.
-</pre>
-
-### Technologies
-
-![Bitcoin](https://img.shields.io/badge/-Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-### Formations
-
-Formations en analyse financière, gestion de portefeuille, utilisation avancée d’Excel et Power BI pour la visualisation et le suivi des actifs.
-
-### Projets
-
-Création d’outils d’analyse et simulation de stratégies dans le cadre de cours et apprentissages spécialisés en finance et crypto.
-
-### Organisations
-
-| Logo                                                                                                 | Nom de l'organisation   | Description                              | Lien                                                     |
-| ---------------------------------------------------------------------------------------------------- | ----------------------- | ---------------------------------------- | -------------------------------------------------------- |
-| [![HFF](https://github.com/HarmonyFidelis-Finances.png)](https://github.com/HarmonyFidelis-Finances) | HarmonyFidelis-Finances | Gestion et analyse financière et crypto. | [🔗 Accéder](https://github.com/HarmonyFidelis-Finances) |
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-phone"></i> Contact</h2>
+</div>
 
 ---
 
-<img src="./assets/images/3d.png" alt="Banniere Modélisation & 3D" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
-
----
-
-## 🧊 Modélisation & 3D
-
-<pre>
-Ce domaine concerne la création et l’animation de modèles 3D, en utilisant des outils comme Blender. Il englobe la modélisation,
-le texturing, et le rendu pour jeux vidéo, animation ou visualisation.
-</pre>
-
-### Technologies
-
-![Blender](https://img.shields.io/badge/-Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
-
-### Formations
-
-Cours et tutoriels approfondis sur Blender, apprentissage des techniques de modélisation, animation, et texturing.
-
-### Projets
-
-Modèles et animations réalisés dans le cadre d’apprentissages spécifiques, exercices de texturing et rendu photoréaliste.
-
-### Organisations
-
-| Logo                                                                                      | Nom de l'organisation | Description                                         | Lien                                               |
-| ----------------------------------------------------------------------------------------- | --------------------- | --------------------------------------------------- | -------------------------------------------------- |
-| [![HF3D](https://github.com/HarmonyFidelis-3D.png)](https://github.com/HarmonyFidelis-3D) | HarmonyFidelis-3D     | Projets personnels de modélisation et animation 3D. | [🔗 Accéder](https://github.com/HarmonyFidelis-3D) |
-
----
-
-<img src="./assets/images/contact.png" alt="Banniere Contact" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
-
----
-
-## 📞 Contact
-
-<pre>
-Retrouvez ici mes moyens de contact professionnels pour échanger ou collaborer.
-</pre>
+> Retrouvez ici mes moyens de contact professionnels pour échanger ou collaborer.
 
 [![Email](https://img.shields.io/badge/Email-D%C3%A9marrer%20un%20email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harmonyfidelis@email.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jérémy-saletteswozniak/)
 
 ---
 
-<img src="./assets/images/support.png" alt="Banniere Support" class="img-responsive" style="width: 100%; height: 15rem; display: block; object-fit: cover;">
+<a id="support"></a>
+
+<div style="background: #262626; color: #ffffff; padding: 2rem; text-align: center; border-radius: 8px; margin: 1rem 0;">
+  <h2 style="margin: 0; font-size: 2.5rem; font-weight: bold; color: #6c5c3f;"><i class="fas fa-heart"></i> Support</h2>
+</div>
 
 ---
 
-## 💖 Support
-
-<pre>
-Soutenez mes projets via les plateformes Patreon et PayPal.
-</pre>
+> Soutenez mes projets via les plateformes Patreon et PayPal.
 
 [![Patreon](https://img.shields.io/badge/Patreon-Support-orange?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/preview/campaign?u=69467720&fan_landing=true&view_as=public)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-blue?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=LCNUQKQAJL5VS)
